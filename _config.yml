@@ -36,6 +36,11 @@ sass:
     sass_dir: _sass
     style: compressed
     quiet_deps: true
+    # Temporary: silence the known Dart Sass @import deprecation from Minimal
+    # Mistakes until the theme/assets migrate to @use/@forward. This hides noise
+    # only; remove after the real migration (Phase 3).
+    silence_deprecations:
+        - import
 # Outputting
 permalink: /:categories/:title/
 paginate: 5 # amount of posts to show

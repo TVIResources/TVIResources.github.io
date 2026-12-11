@@ -4,6 +4,10 @@ search: false
 
 @charset "utf-8";
 
+// Phase 1 guardrail in place (_config.yml silences the known import
+// deprecation; Gemfile pins sass-embedded < 2.0). Phase 3: replace these
+// @import rules with the Minimal Mistakes-supported module entrypoint once the
+// theme migrates off @import, then remove the temporary silencing/pin.
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 

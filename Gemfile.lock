@@ -245,6 +245,7 @@ DEPENDENCIES
   jemoji
   minimal-mistakes-jekyll
   ostruct (~> 0.6.3)
+  sass-embedded (~> 1.0, < 2.0)
   tzinfo-data
   webrick (~> 1.8)
 
