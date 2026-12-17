@@ -87,6 +87,24 @@ The repository also includes editable Fusion 360 and STEP files in `autodesk_fus
 - After printing, check bead movement and use the post-processing steps from the README if beads are tight.
 - Work carefully during cleanup, especially when releasing print-in-place beads with a tool.
 
+## Example printed models
+
+These photos show printed examples of the Open Tactile Abacus designs. They can help teams picture the finished size, bead layout, and classroom readiness before printing.
+
+![Printed 4 by 9 Open Tactile Abacus model on a desk](/assets/images/open-tactile-abacus/img_3054.jpg)
+
+![Close view of printed Open Tactile Abacus beads and frame](/assets/images/open-tactile-abacus/img_3055.jpg)
+
+![Printed 13-column Open Tactile Abacus model](/assets/images/open-tactile-abacus/img_3061.jpg)
+
+![Another angle of a printed Open Tactile Abacus model showing bead rows](/assets/images/open-tactile-abacus/img_3062.jpg)
+
+![Printed Open Tactile Abacus model prepared for classroom use](/assets/images/open-tactile-abacus/img_3209.jpg)
+
+![Side view of printed Open Tactile Abacus beads](/assets/images/open-tactile-abacus/img_3213.jpg)
+
+![Printed Open Tactile Abacus model beside other tactile math materials](/assets/images/open-tactile-abacus/img_3214.jpg)
+
 ## Customization and contribution
 
 Open Tactile Abacus is a practical example of open educational design for visual impairment services. Teachers can contribute by sharing classroom lesson plans, bead-movement routines, assessment rubrics, size variations, or storage and labeling ideas for school kits. If you improve a model or find a classroom need that is not covered, open an issue or pull request in the [GitHub repository](https://github.com/mrhunsaker/OpenTactileAbacus). When sharing or adapting files, keep the attribution noted in the project license.
