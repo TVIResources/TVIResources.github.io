@@ -149,7 +149,7 @@ You have two main options:
 Edit `_config.yml`:
 - Site identity: `title`, `description`, `url`, `baseurl` (if project site), `timezone`
 - Repository link: `repository: <user>/<repo>`
-- Theme skin: `minimal_mistakes_skin: "air"` (change if desired)
+- Theme skin: `minimal_mistakes_skin: "catppuccin_latte"` (change if desired)
 - Pagination: `paginate:`, `paginate_path:`
 - Author info:
   ```
